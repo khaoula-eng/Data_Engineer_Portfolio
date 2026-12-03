@@ -28,14 +28,14 @@ Flow and production management with SAP
 Built Big Data pipelines with NiFi, Hadoop and PySpark
 Trained a CNN model reaching 97% accuracy
 Delivered results in Power BI dashboards
+<video src="Uploading pfe-bigdata-demo.mp4…" controls muted autoplay loop playsinline width="100%"></video>
 
-https://github.com/user-attachments/assets/a9a6407c-cb7b-4dd8-9274-906965afbdd9
 
 ## Al Akhawayn University – Software Development Intern
 
 Developed applications in Python with Django
 
-https://github.com/user-attachments/assets/fe41bd6e-d793-4126-b2d0-6ef165c34f74
+<video src="Uploading online-quiz-demo (1).mp4…" controls muted autoplay loop playsinline width="100%"></video>
 
 ## JESA SA – SAP Intern
 
@@ -49,6 +49,8 @@ Ingestion with Azure Data Factory into ADLS Gen2
 Transformation with Databricks and PySpark, analysis in Synapse Analytics
 Dashboards in Tableau
 
+
+
 ## Data & BI Portfolio
 
 TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
@@ -56,6 +58,8 @@ Waze User Retention: comparison of retained and churned users (Python)
 E-Commerce Store Analytics: sales and profit dashboard (Power BI)
 IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
 TechMaterials Sales: sales and cancelled orders report (Power BI)
+
+
 
 # Machine Learning & AI Projects
 
