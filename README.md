@@ -8,25 +8,25 @@ I'm Khaoula El Hafdaoui, a Junior Data Engineer based in Ifrane, Morocco. I buil
 Computer Science Engineer & PhD researcher at ENSIAS (Mohammed V University) on AI and multi-sensor fusion
 
 # What I do
-Build batch data pipelines from ingestion to reporting
-Design Lakehouse platforms with the Medallion architecture (Bronze, Silver, Gold)
-Set up data governance with Unity Catalog, Key Vault and RBAC on Azure
-Process large volumes of data with Spark, PySpark and the Hadoop ecosystem
-Deploy cloud infrastructure as code with Terraform
-Turn clean data into Power BI dashboards that support decisions
+- Build batch data pipelines from ingestion to reporting
+- Design Lakehouse platforms with the Medallion architecture (Bronze, Silver, Gold)
+- Set up data governance with Unity Catalog, Key Vault and RBAC on Azure
+- Process large volumes of data with Spark, PySpark and the Hadoop ecosystem
+- Deploy cloud infrastructure as code with Terraform
+- Turn clean data into Power BI dashboards that support decisions
 
 # Key experience
 
 ## Forvia – Digitalization Engineering 
 
-Digitalization of industrial processes
-Data engineering for production data
-Flow and production management with SAP
+- Digitalization of industrial processes
+- Data engineering for production data
+- Flow and production management with SAP
 
 ## OCP Group / Teal Technology – Big Data Intern
-Built Big Data pipelines with NiFi, Hadoop and PySpark
-Trained a CNN model reaching 97% accuracy
-Delivered results in Power BI dashboards
+- Built Big Data pipelines with NiFi, Hadoop and PySpark
+- Trained a CNN model reaching 97% accuracy
+- Delivered results in Power BI dashboards
 <video src="img/pfe-bigdata-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## Al Akhawayn University – Software Development Intern
