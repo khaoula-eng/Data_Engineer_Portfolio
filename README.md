@@ -23,6 +23,8 @@ Digitalization of industrial processes
 Data engineering for production data
 Flow and production management with SAP
 
+
+
 ## OCP Group / Teal Technology – Big Data Intern
 
 Built Big Data pipelines with NiFi, Hadoop and PySpark
@@ -35,12 +37,30 @@ Delivered results in Power BI dashboards
 
 Developed applications in Python with Django
 
-<video src="Uploading online-quiz-demo (1).mp4…" controls muted autoplay loop playsinline width="100%"></video>
+<video src="img/Uploading online-quiz-demo (1).mp4…" controls muted autoplay loop playsinline width="100%"></video>
 
 ## JESA SA – SAP Intern
 
 Created purchase requests, purchase orders and supplier records in SAP MM and Ariba
 Projects
+
+<video src="img/sap-mm-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+
+# Data & BI Portfolio
+
+## TechMaterials Sales: sales and cancelled orders report (Power BI)
+
+
+
+E-Commerce Store Analytics: sales and profit dashboard (Power BI)
+
+IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
+TechMaterials Sales: sales and cancelled orders report (Power BI)
+
+TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
+
+
+Waze User Retention: comparison of retained and churned users (Python)
 
 ## Tokyo Olympics Data Pipeline on Azure
 
@@ -48,17 +68,6 @@ End-to-end pipeline on the Tokyo 2021 Olympics dataset
 Ingestion with Azure Data Factory into ADLS Gen2
 Transformation with Databricks and PySpark, analysis in Synapse Analytics
 Dashboards in Tableau
-
-
-
-## Data & BI Portfolio
-
-TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
-Waze User Retention: comparison of retained and churned users (Python)
-E-Commerce Store Analytics: sales and profit dashboard (Power BI)
-IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
-TechMaterials Sales: sales and cancelled orders report (Power BI)
-
 
 
 # Machine Learning & AI Projects
