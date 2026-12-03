@@ -31,7 +31,7 @@ Delivered results in Power BI dashboards
 
 ## Al Akhawayn University – Software Development Intern
 Developed applications in Python with Django
-<video src="img/Uploading online-quiz-demo (1).mp4…" controls muted autoplay loop playsinline width="100%"></video>
+<video src="img/online-quiz-demo (1).mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## JESA SA – SAP Intern
 Created purchase requests, purchase orders and supplier records in SAP MM and Ariba
