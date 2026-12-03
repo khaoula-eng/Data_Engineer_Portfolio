@@ -59,24 +59,22 @@ Dashboards in Tableau
 
 # Machine Learning & AI Projects
 
-Heart Disease Classification: comparison of classification models (scikit-learn)
-Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
-Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
+## Heart Disease Classification: comparison of classification models (scikit-learn)
+## Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
+## Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
 
 More data engineering projects are on the way: Medallion Lakehouse, Unity Catalog and Terraform.
 
 ## Tech stack
 
-Languages: Python (Pandas, NumPy), SQL
-Cloud: Azure (ADLS Gen2, Data Factory, Synapse, Key Vault, RBAC), Databricks, Unity Catalog, Lakehouse Federation (Snowflake)
-Big Data: Spark, PySpark, Cloudera Hadoop, Hive, HBase, NiFi
-DevOps: Terraform, Git, GitHub
-BI & ML: Power BI, Power Query, DAX, scikit-learn, TensorFlow / Keras
+- Languages: Python (Pandas, NumPy), SQL
+- Cloud: Azure (ADLS Gen2, Data Factory, Synapse, Key Vault, RBAC), Databricks, Unity Catalog, Lakehouse Federation (Snowflake)
+- Big Data: Spark, PySpark, Cloudera Hadoop, Hive, HBase, NiFi
+- DevOps: Terraform, Git, GitHub
+- BI & ML: Power BI, Power Query, DAX, scikit-learn, TensorFlow / Keras
 
 ## Essential links
 LinkedIn: linkedin.com/in/khaoulaelhafdaoui
-YouTube: ForwardTech Hub
-Fiverr: kh_techhub
 Email: elhafdaouikhaoula7@gmail.com
 
 Thank you for visiting. I'm open to data engineering opportunities and freelance projects. My goal is to build reliable data platforms that help teams make better decisions, and to make technology easier to learn for everyone.
