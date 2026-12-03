@@ -28,7 +28,7 @@ Flow and production management with SAP
 Built Big Data pipelines with NiFi, Hadoop and PySpark
 Trained a CNN model reaching 97% accuracy
 Delivered results in Power BI dashboards
-<video src="Uploading pfe-bigdata-demo.mp4…" controls muted autoplay loop playsinline width="100%"></video>
+<video src="img/pfe-bigdata-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 
 ## Al Akhawayn University – Software Development Intern
