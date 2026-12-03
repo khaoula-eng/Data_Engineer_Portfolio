@@ -49,10 +49,13 @@ Created purchase requests, purchase orders and supplier records in SAP MM and Ar
 ## E-Commerce Store Analytics: sales and profit dashboard (Power BI)
 
 ## IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
+<video src="img/" controls muted autoplay loop playsinline width="100%"></video>
 
 ## TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
+<video src="img/tiktok-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## Waze User Retention: comparison of retained and churned users (Python)
+<video src="img/waze-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## Tokyo Olympics Data Pipeline on Azure
 End-to-end pipeline on the Tokyo 2021 Olympics dataset
