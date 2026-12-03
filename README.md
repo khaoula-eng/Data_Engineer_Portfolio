@@ -1,4 +1,4 @@
-## Khaoula El Hafdaoui – Portfolio
+## EL HAFDAOUI Khaoula – Portfolio
 
 # Welcome to my portfolio.
 
