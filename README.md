@@ -1,5 +1,9 @@
 ## EL HAFDAOUI Khaoula – Portfolio
 
+<p align="center">
+  <img src="img/nny.png" alt="Khaoula El Hafdaoui" width="200" style="border-radius:50%;">
+</p>
+
 # Welcome to my portfolio.
 
 I'm Khaoula El Hafdaoui, a Junior Data Engineer based in Ifrane, Morocco. I build data pipelines and Lakehouse platforms on Azure and Databricks, and I'm a PhD researcher in AI and multi-sensor data fusion.
