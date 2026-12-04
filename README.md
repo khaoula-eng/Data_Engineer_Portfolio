@@ -23,10 +23,10 @@ I've worked on Big Data and digitalization projects in industrial companies, and
 # Key experience
 
 ## Forvia – Digitalization Engineering 
-
-- Digitalization of industrial processes
-- Data engineering for production data
-- Flow and production management with SAP
+- Improved operational digital performance rate through monitoring and adoption of digital tools
+- Deployed a digital MES tool and trained operational teams on its adoption across production lines
+- Collected, cleaned, and integrated production data from ERP, MES, Excel files, and databases
+<img src="img/digitalization.png" alt="Digitalization of industrial production: data integration, MES deployment and digital performance" width="100%">
 
 ## OCP Group / Teal Technology – Big Data Intern
 I designed a Big Data platform for industrial data with two pipelines. The structured pipeline collects sensor data from an OPC UA server with Apache NiFi, stores it in HDFS on Cloudera, processes it with Hue and visualizes it in Power BI. The unstructured pipeline ingests camera images, prepares them with PySpark and classifies them with a CNN model that detects fire with 97% accuracy, with predictions shown in a Streamlit app.
