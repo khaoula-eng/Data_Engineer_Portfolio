@@ -94,15 +94,15 @@ A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with
 
 ## Tech stack
 
-- **Languages:** Python (Pandas, NumPy), SQL
-- **Azure & Databricks:** ADLS Gen2, Data Factory, Synapse Analytics, Databricks, Key Vault, RBAC
-- **Data Governance:** Unity Catalog, Medallion architecture (Bronze/Silver/Gold), Lakehouse Federation (Snowflake)
-- **Big Data:** Apache Spark / PySpark, Cloudera Hadoop (HDFS, Hive, HBase), Apache NiFi
-- **IaC & Tools:** Terraform, Databricks CLI, Git / GitHub
-- **BI & Visualization:** Power BI (Power Query, DAX), Matplotlib, Seaborn
-- **Machine Learning:** scikit-learn, TensorFlow / Keras
+- **Languages & Data Analysis:** Python (Pandas, NumPy, PySpark), SQL, Power Query
+- **Data Engineering:** ETL/ELT pipelines, data modeling, batch and real-time ingestion, data transformation
+- **Big Data & Orchestration:** Apache Spark, Apache Kafka, Apache NiFi, Hadoop (HDFS, Hive), Azure Data Factory
+- **Cloud:** Azure (ADLS Gen2, Databricks, Synapse Analytics, Key Vault, RBAC), AWS (S3, Glue, Athena)
+- **Visualization & Reporting:** Power BI, Excel, Matplotlib, Streamlit
+- **Web Development:** HTML, CSS, PHP (Laravel), Python (Django), WordPress
+- **ERP:** SAP MM (purchasing, supplier management), SAP PP (production flows), Odoo
 
-**Also familiar with:** SAP MM, Django, OpenCV, Streamlit, Tableau
+**Also familiar with:** Airflow, Terraform, Docker, CI/CD (GitHub Actions), Unity Catalog, Lakehouse Federation (Snowflake), SAP Ariba
 
 ## Thank you for visiting
 For business inquiries and collaborations, feel free to contact me:
