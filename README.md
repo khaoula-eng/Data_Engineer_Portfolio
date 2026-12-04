@@ -59,17 +59,21 @@ Created purchase requests, purchase orders and supplier records in SAP MM and Ar
 <video src="img/waze-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## Tokyo Olympics Data Pipeline on Azure
-End-to-end pipeline on the Tokyo 2021 Olympics dataset
-Ingestion with Azure Data Factory into ADLS Gen2
-Transformation with Databricks and PySpark, analysis in Synapse Analytics
-Dashboards in Tableau
+- End-to-end pipeline on the Tokyo 2021 Olympics dataset
+- Ingestion with Azure Data Factory into ADLS Gen2
+- Transformation with Databricks and PySpark, analysis in Synapse Analytics
+- Dashboards in Tableau
 
+<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 # Machine Learning & AI Projects
 
 ## Heart Disease Classification: comparison of classification models (scikit-learn)
+<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 ## Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
+<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 ## Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
+<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 More data engineering projects are on the way: Medallion Lakehouse, Unity Catalog and Terraform.
 
