@@ -44,12 +44,13 @@ Created purchase requests, purchase orders and supplier records in SAP MM and Ar
 # Projects
 
 ## TechMaterials Sales: sales and cancelled orders report (Power BI)
-
+<video src="img/techmaterials-sales-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## E-Commerce Store Analytics: sales and profit dashboard (Power BI)
+<video src="img/ecommerce-sales-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
-<video src="img/" controls muted autoplay loop playsinline width="100%"></video>
+<video src="img/hr-attrition-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 
 ## TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
 <video src="img/tiktok-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
