@@ -87,7 +87,7 @@ A deep learning model with convolutional layers and residual blocks that locates
 <video src="img/facial-keypoints-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 Stack: Python · TensorFlow / Keras
 
-## FiltreSnap – Real-time Face Filters (https://github.com/khaoula-eng/FiltreSnap_WithOpenCV)
+## FiltreSnap – Real-time Face Filters
 A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with a Haar cascade classifier, then overlays sunglasses, a hat and a mustache, resized and positioned to fit each face. Press 1, 2 or 3 to switch between sunglasses styles.
 <video src="img/filtresnap-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 **Stack:** Python · OpenCV · Haar cascades · NumPy
