@@ -103,8 +103,9 @@ A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with
 - **Machine Learning:** scikit-learn, TensorFlow / Keras
 
 **Also familiar with:** SAP MM, Django, OpenCV, Streamlit, Tableau
-## Essential links
-- LinkedIn: linkedin.com/in/khaoulaelhafdaoui
-- Email: elhafdaouikhaoula7@gmail.com
 
-## Thank you for visiting. I'm open to data engineering opportunities and freelance projects. My goal is to build reliable data platforms that help teams make better decisions, and to make technology easier to learn for everyone.
+## Thank you for visiting
+For business inquiries and collaborations, feel free to contact me:
+
+- **LinkedIn:** [linkedin.com/in/khaoulaelhafdaoui](https://www.linkedin.com/in/khaoulaelhafdaoui/)
+- **Email:** [elhafdaouikhaoula7@gmail.com](mailto:elhafdaouikhaoula7@gmail.com)
