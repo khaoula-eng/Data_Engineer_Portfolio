@@ -94,8 +94,6 @@ A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with
 
 ## Tech stack
 
-## Tech stack
-
 - **Languages:** Python (Pandas, NumPy), SQL
 - **Azure & Databricks:** ADLS Gen2, Data Factory, Synapse Analytics, Databricks, Key Vault, RBAC
 - **Data Governance:** Unity Catalog, Medallion architecture (Bronze/Silver/Gold), Lakehouse Federation (Snowflake)
