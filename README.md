@@ -5,10 +5,10 @@
 
 # Welcome to my portfolio.
 
-I'm Khaoula El Hafdaoui, a Junior Data Engineer based in Ifrane, Morocco. I build data pipelines and Lakehouse platforms on Azure and Databricks, and I'm a PhD researcher in AI and multi-sensor data fusion.
+I'm Khaoula El Hafdaoui, Junior Data Engineer & PhD researcher in AI and multi-sensor fusion
 
-# About me
-Computer Science Engineer & PhD researcher at ENSIAS (Mohammed V University) on AI and multi-sensor fusion
+I like the moment when messy data becomes something people can trust and use. I design pipelines that move data from its source to clean, well-organized platforms, ready for analysis, dashboards and AI.
+I've worked on Big Data and digitalization projects in industrial companies, and I'm now a PhD researcher in Artificial Intelligence. This mix helps me build data solutions that are both practical and forward-looking.
 
 # What I do
 
