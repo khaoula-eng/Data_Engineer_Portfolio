@@ -1,5 +1,4 @@
-## EL HAFDAOUI Khaoula – Portfolio
-
+<h1 align="center">EL HAFDAOUI Khaoula – Portfolio</h1>
 <p align="center">
   <img src="img/nny.png" alt="Khaoula El Hafdaoui" width="200" style="border-radius:50%;">
 </p>
@@ -28,54 +27,65 @@ Computer Science Engineer & PhD researcher at ENSIAS (Mohammed V University) on 
 - Flow and production management with SAP
 
 ## OCP Group / Teal Technology – Big Data Intern
-- Built Big Data pipelines with NiFi, Hadoop and PySpark
-- Trained a CNN model reaching 97% accuracy
-- Delivered results in Power BI dashboards
+I designed a Big Data platform for industrial data with two pipelines. The structured pipeline collects sensor data from an OPC UA server with Apache NiFi, stores it in HDFS on Cloudera, processes it with Hue and visualizes it in Power BI. The unstructured pipeline ingests camera images, prepares them with PySpark and classifies them with a CNN model that detects fire with 97% accuracy, with predictions shown in a Streamlit app.
 <video src="img/pfe-bigdata-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: OPC UA · Apache NiFi · Cloudera Hadoop (HDFS) · Hue · PySpark · CNN · Power BI · Streamlit
 
 ## Al Akhawayn University – Software Development Intern
-Developed applications in Python with Django
+I developed an online quiz platform in Python with Django. Administrators manage students, courses and questions, while students log in, take exams and see their marks right away.
 <video src="img/online-quiz-demo (1).mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Python · Django · HTML/CSS · UML (use case and sequence diagrams) · MySQL
 
 ## JESA SA – SAP Intern
-Created purchase requests, purchase orders and supplier records in SAP MM and Ariba
+I worked on the purchasing process in SAP MM: creating supplier records as Business Partners, creating purchase requisitions (ME51N) approved through a release strategy, and converting them into purchase orders (ME21N). Sensitive company data is blurred in the demo.
 <video src="img/sap-mm-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: SAP ERP · SAP MM · SAP Ariba
 
 # Projects
 
 ## TechMaterials Sales: sales and cancelled orders report (Power BI)
+A two-page report on the 2023 sales of a tech products company. The first page follows 2.4M€ in sales from 500 orders by month and region. The second focuses on the 123 cancelled orders, worth 550K€, and shows that the East region has the highest cancellation rate (28.8%).
 <video src="img/techmaterials-sales-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Power BI · DAX
 
 ## E-Commerce Store Analytics: sales and profit dashboard (Power BI)
+An interactive sales dashboard for an Indian online store, with 438K in sales and 37K in profit. Quarter and state filters show that Q1 is the strongest quarter, clothing makes up 63% of items sold, cash on delivery is the main payment mode, and some months run at a loss.
 <video src="img/ecommerce-sales-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Power BI · Power Query · DAX
 
 ## IBM HR Attrition: attrition drivers and retention recommendations (Power BI)
+An HR dashboard on 1,470 employees and a 16.1% attrition rate. It shows who leaves, when and why, by department, gender, age, education, salary and job level. A second page turns the findings into retention recommendations for HR teams.
 <video src="img/hr-attrition-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Power BI · Power Query · DAX
 
 ## TikTok Video Engagement: exploratory analysis of engagement and moderation patterns (Python)
+An exploratory analysis of 19,382 TikTok videos. It studies the distribution of views, likes, comments, shares and downloads, and compares claim and opinion videos. Claim videos attract most of the views and are more often posted by authors under review or banned.
 <video src="img/tiktok-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Python · Pandas · Matplotlib · Seaborn
 
 ## Waze User Retention: comparison of retained and churned users (Python)
+An exploratory analysis of 14,999 Waze users to understand churn. Less than 18% of users churned, and churn is the same on iPhone and Android. It rises with the distance driven per day and falls sharply for users who drive often.
 <video src="img/waze-eda-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Python · Pandas · NumPy · Matplotlib · Seaborn
 
 ## Tokyo Olympics Data Pipeline on Azure
-- End-to-end pipeline on the Tokyo 2021 Olympics dataset
-- Ingestion with Azure Data Factory into ADLS Gen2
-- Transformation with Databricks and PySpark, analysis in Synapse Analytics
-- Dashboards in Tableau
-
+An end-to-end Azure pipeline on the Tokyo 2021 Olympics dataset. Azure Data Factory copies five datasets (athletes, coaches, entries by gender, medals and teams) into ADLS Gen2. Databricks and PySpark clean and transform the data, Synapse Analytics queries it with SQL, and the results are visualized in dashboards.
 <video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Stack: Azure Data Factory · ADLS Gen2 · Databricks · PySpark · Synapse Analytics · SQL
 
 # Machine Learning & AI Projects
 
 ## Heart Disease Classification: comparison of classification models (scikit-learn)
-<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
-## Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
-<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
-## Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
-<video src="img/tokyo-pipeline-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+Predicts whether a patient has heart disease from health indicators such as age, chest pain type, blood pressure and cholesterol, by training and comparing several classification models.
+Stack: Python · scikit-learn
 
-More data engineering projects are on the way: Medallion Lakehouse, Unity Catalog and Terraform.
+## Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
+A deep learning model with convolutional layers and residual blocks that locates 15 facial key points on 96×96 grayscale images, a building block for emotion detection.
+Stack: Python · TensorFlow / Keras
+
+## Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
+A regression model that predicts the auction price of bulldozers from their characteristics and past sales, evaluated with RMSLE.
+Stack: Python · Machine Learning
 
 ## Tech stack
 
@@ -86,7 +96,7 @@ More data engineering projects are on the way: Medallion Lakehouse, Unity Catalo
 - BI & ML: Power BI, Power Query, DAX, scikit-learn, TensorFlow / Keras
 
 ## Essential links
-LinkedIn: linkedin.com/in/khaoulaelhafdaoui
-Email: elhafdaouikhaoula7@gmail.com
+- LinkedIn: linkedin.com/in/khaoulaelhafdaoui
+- Email: elhafdaouikhaoula7@gmail.com
 
-Thank you for visiting. I'm open to data engineering opportunities and freelance projects. My goal is to build reliable data platforms that help teams make better decisions, and to make technology easier to learn for everyone.
+## Thank you for visiting. I'm open to data engineering opportunities and freelance projects. My goal is to build reliable data platforms that help teams make better decisions, and to make technology easier to learn for everyone.
