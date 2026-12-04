@@ -82,13 +82,8 @@ Stack: Python · scikit-learn
 
 ## Emotion AI – Facial Keypoints: CNN with residual blocks detecting 15 facial key points (TensorFlow / Keras)
 A deep learning model with convolutional layers and residual blocks that locates 15 facial key points on 96×96 grayscale images, a building block for emotion detection.
-<video src="img/heart-disease-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
+<video src="img/facial-keypoints-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
 Stack: Python · TensorFlow / Keras
-
-## Bulldozer Price Prediction: regression on auction prices, evaluated with RMSLE
-A regression model that predicts the auction price of bulldozers from their characteristics and past sales, evaluated with RMSLE.
-<video src="img/heart-disease-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
-Stack: Python · Machine Learning
 
 ## FiltreSnap – Real-time Face Filters (https://github.com/khaoula-eng/FiltreSnap_WithOpenCV)
 A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with a Haar cascade classifier, then overlays sunglasses, a hat and a mustache, resized and positioned to fit each face. Press 1, 2 or 3 to switch between sunglasses styles.
