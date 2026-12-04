@@ -11,12 +11,14 @@ I'm Khaoula El Hafdaoui, a Junior Data Engineer based in Ifrane, Morocco. I buil
 Computer Science Engineer & PhD researcher at ENSIAS (Mohammed V University) on AI and multi-sensor fusion
 
 # What I do
-- Build batch data pipelines from ingestion to reporting
-- Design Lakehouse platforms with the Medallion architecture (Bronze, Silver, Gold)
-- Set up data governance with Unity Catalog, Key Vault and RBAC on Azure
+
+- Build ETL/ELT pipelines that ingest, transform and integrate data from source to reporting
+- Orchestrate data flows with Azure Data Factory and Apache NiFi
+- Design Lakehouse platforms on Databricks with the Medallion architecture (Bronze, Silver, Gold)
+- Set up data governance and access control with Unity Catalog, Key Vault and RBAC
 - Process large volumes of data with Spark, PySpark and the Hadoop ecosystem
-- Deploy cloud infrastructure as code with Terraform
-- Turn clean data into Power BI dashboards that support decisions
+- Provision cloud environments as code with Terraform
+- Turn clean data into Power BI dashboards and machine learning models that support decisions
 
 # Key experience
 
@@ -29,7 +31,7 @@ Computer Science Engineer & PhD researcher at ENSIAS (Mohammed V University) on 
 ## OCP Group / Teal Technology – Big Data Intern
 I designed a Big Data platform for industrial data with two pipelines. The structured pipeline collects sensor data from an OPC UA server with Apache NiFi, stores it in HDFS on Cloudera, processes it with Hue and visualizes it in Power BI. The unstructured pipeline ingests camera images, prepares them with PySpark and classifies them with a CNN model that detects fire with 97% accuracy, with predictions shown in a Streamlit app.
 <video src="img/pfe-bigdata-demo.mp4" controls muted autoplay loop playsinline width="100%"></video>
-Stack: OPC UA · Apache NiFi · Cloudera Hadoop (HDFS) · Hue · PySpark · CNN · Power BI · Streamlit
+Stack: OPC UA · Apache NiFi · Cloudera Hadoop (HDFS) · Kafka · Hue · PySpark · CNN · Power BI · Streamlit
 
 ## Al Akhawayn University – Software Development Intern
 I developed an online quiz platform in Python with Django. Administrators manage students, courses and questions, while students log in, take exams and see their marks right away.
@@ -92,12 +94,17 @@ A real-time Snapchat-style filter app. OpenCV detects faces from the webcam with
 
 ## Tech stack
 
-- Languages: Python (Pandas, NumPy), SQL
-- Cloud: Azure (ADLS Gen2, Data Factory, Synapse, Key Vault, RBAC), Databricks, Unity Catalog, Lakehouse Federation (Snowflake)
-- Big Data: Spark, PySpark, Cloudera Hadoop, Hive, HBase, NiFi
-- DevOps: Terraform, Git, GitHub
-- BI & ML: Power BI, Power Query, DAX, scikit-learn, TensorFlow / Keras
+## Tech stack
 
+- **Languages:** Python (Pandas, NumPy), SQL
+- **Azure & Databricks:** ADLS Gen2, Data Factory, Synapse Analytics, Databricks, Key Vault, RBAC
+- **Data Governance:** Unity Catalog, Medallion architecture (Bronze/Silver/Gold), Lakehouse Federation (Snowflake)
+- **Big Data:** Apache Spark / PySpark, Cloudera Hadoop (HDFS, Hive, HBase), Apache NiFi
+- **IaC & Tools:** Terraform, Databricks CLI, Git / GitHub
+- **BI & Visualization:** Power BI (Power Query, DAX), Matplotlib, Seaborn
+- **Machine Learning:** scikit-learn, TensorFlow / Keras
+
+**Also familiar with:** SAP MM, Django, OpenCV, Streamlit, Tableau
 ## Essential links
 - LinkedIn: linkedin.com/in/khaoulaelhafdaoui
 - Email: elhafdaouikhaoula7@gmail.com
